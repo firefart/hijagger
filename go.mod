@@ -6,7 +6,7 @@ require (
 	github.com/jpillora/go-tld v1.2.1
 	github.com/likexian/whois v1.15.7
 	github.com/likexian/whois-parser v1.24.21
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/projectdiscovery/retryabledns v1.0.121
 	github.com/sirupsen/logrus v1.10.2
 	github.com/urfave/cli/v2 v2.27.7
