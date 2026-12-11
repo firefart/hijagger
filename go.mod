@@ -10,7 +10,7 @@ require (
 	github.com/projectdiscovery/retryabledns v1.0.122
 	github.com/sirupsen/logrus v1.10.2
 	github.com/urfave/cli/v2 v2.27.7
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
+	golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152
 	golang.org/x/sync v0.25.0
 )
 
